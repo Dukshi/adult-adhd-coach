@@ -69,7 +69,7 @@ If a platform does not support Agent Skills but supports custom project/agent in
 
 ### Package a local copy for upload (PowerShell)
 
-Run in a directory where the repository has been cloned into a folder specifically named `adult-adhd-coach`. Build a clean ZIP containing only the six instruction/reference Markdown files, not Git history or other files:
+Run in a directory where the repository has been cloned into a folder specifically named `adult-adhd-coach`. Build a clean ZIP containing the six instruction/reference Markdown files and the MIT license, not Git history or other files:
 
 ```powershell
 $skill = (Resolve-Path .\adult-adhd-coach).Path
@@ -77,6 +77,7 @@ $stage = Join-Path ([System.IO.Path]::GetTempPath()) ("coach-package-" + [guid]:
 $dest = Join-Path $stage 'adult-adhd-coach'
 New-Item -ItemType Directory -Path $dest -Force | Out-Null
 Copy-Item -LiteralPath (Join-Path $skill 'SKILL.md') -Destination $dest
+Copy-Item -LiteralPath (Join-Path $skill 'LICENSE') -Destination $dest
 Copy-Item -LiteralPath (Join-Path $skill 'references') -Destination $dest -Recurse
 Compress-Archive -LiteralPath $dest -DestinationPath (Join-Path $stage 'adult-adhd-coach.zip')
 Join-Path $stage 'adult-adhd-coach.zip'
@@ -119,4 +120,6 @@ Structural and package checks were performed. The behavioral scenarios are accep
 
 ---
 
-The repository is publicly readable. A formal redistribution license has not yet been selected; please check the repository for updates before modifying or redistributing it.
+## License
+
+The original skill and its documentation are licensed under the [MIT License](LICENSE), including the original content in the v1.1 public beta ZIP. You may use, modify, distribute, and sell copies, provided you retain the copyright and permission notice. External sources retain their respective rights; this license does not grant rights to third-party books or articles. The pre-existing beta ZIP and its checksum are unchanged; when redistributing that ZIP, include a copy of the [MIT License](LICENSE) alongside it, or build a new package using the instructions above.
