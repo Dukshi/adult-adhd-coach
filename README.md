@@ -114,6 +114,10 @@ This is an experimental assistant workflow, **not medical advice, psychotherapy,
 
 Structural and package checks were performed. The behavioral scenarios are acceptance criteria; independent end-to-end testing and clinical validation have not been completed. Report a problem using a fictional or redacted example. No clinical efficacy claim is made.
 
+## Living research log
+
+The [daily research agent protocol](research/README.md) defines a maintained public evidence-review process. See the [dated research entries](research/entries/) for source-linked findings, educational resources, and anonymized practical themes. Entries are review-pending references, not model training data or automatic changes to the operational skill. Important clinical or safety-related claims require qualified review before any release.
+
 ## فارسی
 
 این اسکیل برای کمک عملی به بزرگسالان در اولویت‌بندی، شروع و ادامهٔ کارها، شناخت مانع و بازبینی نتیجه ساخته شده است. هدف این نیست که هوش مصنوعی نقش درمانگر یا تشخیص‌دهنده را بگیرد. فایل ZIP را در **Plugins → Skills → Add → Upload** وارد کنید، اگر این قابلیت در حسابتان فعال است. برای Codex در ویندوز، دستورات CMD یا PowerShell بالا را اجرا کنید. در چت خود بگویید: «از Adult ADHD Coach استفاده کن؛ کمک کن فقط یک اقدام مشخص برای شروع کار انتخاب کنم.» نسخهٔ عمومی شامل هیچ اطلاعات شخصی نیست. شیوهٔ همکاری و ترجیحات خود را جدا، خصوصی و با رضایت تنظیم کنید.
