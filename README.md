@@ -13,10 +13,19 @@ A portable, non-clinical coaching skill that teaches an AI assistant *how to hel
 
 ## Quick install: ChatGPT
 
-1. Download the packaged skill ZIP from this repository's release when available. Alternatively clone or download the source, then package the skill folder as shown below.
+1. [Download the ready-to-install public beta ZIP](https://github.com/Dukshi/adult-adhd-coach/releases/download/v1.1.0-beta.1/adult-adhd-coach-public-v1.1.zip) from the [release page](https://github.com/Dukshi/adult-adhd-coach/releases/tag/v1.1.0-beta.1). Alternatively clone or download the source, then package the skill folder as shown below.
 2. In ChatGPT, open **Plugins → Skills → Add → Upload from your computer**, if available in your account.
 3. Choose the ZIP containing `adult-adhd-coach/SKILL.md` and `adult-adhd-coach/references/`. Review the instructions before installing.
 4. Ask: “Use Adult ADHD Coach. Help me prioritize these tasks and pick the smallest useful first action.”
+
+**Download via Windows CMD (no Git required):**
+
+```bat
+curl.exe -fL -o adult-adhd-coach-public-v1.1.zip "https://github.com/Dukshi/adult-adhd-coach/releases/download/v1.1.0-beta.1/adult-adhd-coach-public-v1.1.zip"
+certutil -hashfile adult-adhd-coach-public-v1.1.zip SHA256
+```
+
+Expected SHA-256: `be007f1d6d567e8009cd2ee865ce43d6c4fe7b10803a3f9dcede57d7ae8f76d5`. Then upload the ZIP using the ChatGPT steps above. No command execution is needed to run the skill itself.
 
 The availability of Skills and automatic activation depends on product, account and workspace. [Official ChatGPT Skills documentation](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
 
